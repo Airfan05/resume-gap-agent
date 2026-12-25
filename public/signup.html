@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en" data-theme="day">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create an account, Resume Gap Agent</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#14254d">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="login">
+    <a class="wordmark" href="/">Resume Gap <span>agent</span></a>
+    <h1>Create an account.</h1>
+    <p class="sub">Your resume profile stays in this browser, under your account.</p>
+    <form method="post" action="/signup" id="signup">
+      <div class="field">
+        <label class="label" for="user">username</label>
+        <input type="text" id="user" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" pattern="[A-Za-z0-9._\-]{3,24}" maxlength="24" title="3 to 24 characters: letters, numbers, dot, dash or underscore" required autofocus>
+      </div>
+      <div class="field">
+        <label class="label" for="pw">password</label>
+        <input type="password" id="pw" name="password" autocomplete="new-password" minlength="8" required>
+      </div>
+      <div class="field">
+        <label class="label" for="pw2">confirm password</label>
+        <input type="password" id="pw2" autocomplete="new-password" minlength="8" required>
+      </div>
+      <div class="field">
+        <label class="label" for="code">invite code, if your host requires one</label>
+        <input type="text" id="code" name="code" autocomplete="off" spellcheck="false">
+      </div>
+      <button class="primary" type="submit">Create account</button>
+      <p class="error" id="err" hidden></p>
+    </form>
+    <p class="fine">Already have an account? <a href="/login">Sign in</a>.</p>
+  </main>
+  <script>
+    const messages = {
+      exists: "That username is taken. Pick another.",
+      username: "Usernames use 3 to 24 characters: letters, numbers, dot, dash or underscore.",
+      password: "Passwords need at least 8 characters.",
+      invalid: "Use 3 to 24 letters, numbers, dot, dash or underscore, and a password of at least 8 characters.",
+      code: "That invite code is not valid.",
+      closed: "Sign-ups are closed on this host."
+    };
+    const params = new URLSearchParams(location.search);
+    const kept = params.get("u");
+    if (kept) document.getElementById("user").value = kept;
+    const reason = params.get("e");
+    if (reason && messages[reason]) {
+      document.getElementById("err").textContent = messages[reason];
+      document.getElementById("err").hidden = false;
+    }
+    document.getElementById("signup").addEventListener("submit", (event) => {
+      if (document.getElementById("pw").value !== document.getElementById("pw2").value) {
+        event.preventDefault();
+        document.getElementById("err").textContent = "The passwords do not match.";
+        document.getElementById("err").hidden = false;
+      }
+    });
+  </script>
+</body>
+</html>

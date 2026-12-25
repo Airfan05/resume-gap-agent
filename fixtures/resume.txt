@@ -1,0 +1,27 @@
+Ahmad Irfan
+Backend engineer, Kuala Lumpur
+
+SUMMARY
+Backend engineer with five years building payment and reporting services for
+telecom operators. Comfortable owning a service from design through on-call.
+
+EXPERIENCE
+Senior Backend Engineer, Nexsec (2022 - present)
+- Built REST APIs in Node.js serving 4 million requests a day across 3 services.
+- Migrated 11 services from virtual machines to Docker containers, cutting
+  deployment time from 40 minutes to 6.
+- Designed PostgreSQL schemas for a usage-reporting pipeline handling 90 million
+  rows per month.
+- Led a team of four engineers and ran the weekly incident review.
+
+Backend Engineer, Telekom Malaysia (2019 - 2022)
+- Wrote Python batch jobs for fault-ticket ingestion and normalisation.
+- Introduced Git branching rules and CI checks that reduced broken releases by half.
+- Built an internal dashboard in JavaScript and SQL used by 60 operations staff.
+
+SKILLS
+Node.js, Python, JavaScript, SQL, PostgreSQL, Docker, Git, Linux, REST APIs,
+incident response, technical writing.
+
+EDUCATION
+BSc Computer Science, Universiti Malaya, 2019.

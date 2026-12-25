@@ -1,0 +1,11 @@
+{
+  "checkedAt": "2026-12-05T06:50:46.876Z",
+  "total": 44,
+  "rated": 40,
+  "missing": [
+    "https://www.coursera.org/learn/typescript-7-type-system",
+    "https://www.coursera.org/learn/nodejs-express-foundations",
+    "https://www.coursera.org/learn/packt-novice-to-ninja-system-design-high-level-design-wjkff",
+    "https://www.coursera.org/learn/packt-foundations-of-microservices-and-rest-apis-with-spring-boot-drlce"
+  ]
+}

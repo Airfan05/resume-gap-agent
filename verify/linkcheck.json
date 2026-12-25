@@ -1,0 +1,408 @@
+{
+  "checkedAt": "2026-12-06T07:37:00.185Z",
+  "total": 80,
+  "ok": 80,
+  "failed": [],
+  "results": [
+    {
+      "url": "https://www.coursera.org/specializations/python",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://developers.google.com/edu/python",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/learn/programming-with-javascript",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/learn/html-css-javascript-for-web-developers",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/learn/learn-typescript",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/learn/typescript-7-type-system",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/learn/react-basics",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/learn/advanced-react",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/learn/developing-backend-apps-with-nodejs-and-express",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/learn/nodejs-express-foundations",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/learn/sql-for-data-science",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.kaggle.com/learn/intro-to-sql",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.kaggle.com/learn/advanced-sql",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/learn/database-design-postgresql",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/specializations/postgresql-for-everybody",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/training/modules/intro-to-containers/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://training.linuxfoundation.org/training/containers-fundamentals/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://training.linuxfoundation.org/training/introduction-to-kubernetes/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/learn/google-kubernetes-engine",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/learn/aws-cloud-technical-essentials",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/training/paths/azure-fundamentals/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/training/modules/intro-to-git/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/learn/version-control-with-git",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://training.linuxfoundation.org/training/introduction-to-linux/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.edx.org/learn/linux/the-linux-foundation-introduction-to-linux",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/crash-course",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/specializations/machine-learning-introduction",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.kaggle.com/learn/pandas",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/professional-certificates/google-data-analytics",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/professional-certificates/google-project-management",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/learn/project-management-foundations",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/learn/excel-essentials",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/specializations/data-visualization",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/learn/scala-spark-big-data",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/learn/getting-started-with-terraform-for-google-cloud",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/training/paths/terraform-fundamentals/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/learn/continuous-integration-and-continuous-delivery-ci-cd",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/training/modules/create-a-build-pipeline/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/learn/logging-monitoring-observability-google-cloud",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/learn/observability-in-google-cloud",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/training/modules/design-monitoring-strategy-on-azure/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/specializations/google-golang",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/learn/golang-getting-started",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/learn/pearson-system-design-fundamentals-livelesson-video-training-n1kdi",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/learn/packt-novice-to-ninja-system-design-high-level-design-wjkff",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/learn/microservices",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/learn/packt-foundations-of-microservices-and-rest-apis-with-spring-boot-drlce",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/learn/java-programming",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/specializations/java-programming",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/learn/java-spring-boot",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/learn/packt-spring-boot-foundations-lutga",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/learn/introduction-software-testing",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/learn/software-testing-fundamentals-and-methodologies",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/professional-certificates/google-cybersecurity",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-security-concepts-methodologies/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/learn/intro-to-devops",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://training.linuxfoundation.org/training/introduction-to-devops-and-site-reliability-engineering/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/learn/gcp-fundamentals",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/learn/apis",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/training/modules/build-web-api-aspnet-core/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/specializations/agile-development",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.coursera.org/learn/agile-development-and-scrum",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.fiberu.org/FTTX/index.html",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.thefoa.org/FTTX/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.edoxi.com/fttx-network-course",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.fiberu.org/basic/index.html",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.thefoa.org/cfot.htm",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://ncti.com/course/?courseid=13043",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.fiberu.org/FTTX/LP3.html",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://ncti.com/course/?courseid=13034",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.fiberu.org/broadband/index.html",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.fiberu.org/OSP/index.html",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.nokia.com/learning/certifications/onc/onos/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.nokia.com/learning/certifications/nsp/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://ncti.com/course/?courseid=13140",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.nokia.com/learning/solutions/nsp/network-service-assurance/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.nokia.com/learning/solutions/nsp/courses/telemetry/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "https://www.fiberu.org/OTDR/index.html",
+      "status": 200,
+      "ok": true
+    }
+  ]
+}

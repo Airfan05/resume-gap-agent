@@ -1,0 +1,740 @@
+{
+  "python": [
+    {
+      "title": "Python for Everybody",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/specializations/python",
+      "free": false,
+      "rating": 4.83,
+      "ratings": 233825,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    },
+    {
+      "title": "Google's Python Class",
+      "provider": "Google for Developers",
+      "url": "https://developers.google.com/edu/python",
+      "free": true
+    }
+  ],
+  "javascript": [
+    {
+      "title": "Programming with JavaScript",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/learn/programming-with-javascript",
+      "free": false,
+      "rating": 4.66,
+      "ratings": 4979,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    },
+    {
+      "title": "HTML, CSS, and Javascript for Web Developers",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/learn/html-css-javascript-for-web-developers",
+      "free": false,
+      "rating": 4.69,
+      "ratings": 17179,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    }
+  ],
+  "typescript": [
+    {
+      "title": "Learn Typescript",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/learn/learn-typescript",
+      "free": false,
+      "rating": 4.56,
+      "ratings": 61,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    },
+    {
+      "title": "TypeScript 7 Type System",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/learn/typescript-7-type-system",
+      "free": false
+    }
+  ],
+  "react": [
+    {
+      "title": "React Basics",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/learn/react-basics",
+      "free": false,
+      "rating": 4.69,
+      "ratings": 2619,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    },
+    {
+      "title": "Advanced React",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/learn/advanced-react",
+      "free": false,
+      "rating": 4.62,
+      "ratings": 1521,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    }
+  ],
+  "nodejs": [
+    {
+      "title": "Developing Back-End Apps with Node.js and Express",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/learn/developing-backend-apps-with-nodejs-and-express",
+      "free": false,
+      "rating": 4.45,
+      "ratings": 634,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    },
+    {
+      "title": "Node.js & Express.js Foundations",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/learn/nodejs-express-foundations",
+      "free": false
+    }
+  ],
+  "sql": [
+    {
+      "title": "SQL for Data Science",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/learn/sql-for-data-science",
+      "free": false,
+      "rating": 4.62,
+      "ratings": 17244,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    },
+    {
+      "title": "Intro to SQL",
+      "provider": "Kaggle",
+      "url": "https://www.kaggle.com/learn/intro-to-sql",
+      "free": true
+    },
+    {
+      "title": "Advanced SQL",
+      "provider": "Kaggle",
+      "url": "https://www.kaggle.com/learn/advanced-sql",
+      "free": true
+    }
+  ],
+  "postgresql": [
+    {
+      "title": "Database Design and Basic SQL in PostgreSQL",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/learn/database-design-postgresql",
+      "free": false,
+      "rating": 4.78,
+      "ratings": 1140,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    },
+    {
+      "title": "PostgreSQL for Everybody",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/specializations/postgresql-for-everybody",
+      "free": false,
+      "rating": 4.78,
+      "ratings": 1140,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    }
+  ],
+  "docker": [
+    {
+      "title": "Build a Containerized Web Application with Docker",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/intro-to-containers/",
+      "free": true
+    },
+    {
+      "title": "Containers Fundamentals (LFS253)",
+      "provider": "Linux Foundation",
+      "url": "https://training.linuxfoundation.org/training/containers-fundamentals/",
+      "free": false
+    }
+  ],
+  "kubernetes": [
+    {
+      "title": "Introduction to Kubernetes (LFS158)",
+      "provider": "Linux Foundation",
+      "url": "https://training.linuxfoundation.org/training/introduction-to-kubernetes/",
+      "free": true
+    },
+    {
+      "title": "Getting Started with Google Kubernetes Engine",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/learn/google-kubernetes-engine",
+      "free": false,
+      "rating": 4.52,
+      "ratings": 3716,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    }
+  ],
+  "aws": [
+    {
+      "title": "AWS Cloud Technical Essentials",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/learn/aws-cloud-technical-essentials",
+      "free": false,
+      "rating": 4.76,
+      "ratings": 6349,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    }
+  ],
+  "azure": [
+    {
+      "title": "Introduction to Cloud Infrastructure: Describe Cloud Concepts",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/paths/azure-fundamentals/",
+      "free": true
+    },
+    {
+      "title": "Describe Cloud Computing",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/",
+      "free": true
+    }
+  ],
+  "git": [
+    {
+      "title": "Introduction to Git",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/intro-to-git/",
+      "free": true
+    },
+    {
+      "title": "Version Control with Git",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/learn/version-control-with-git",
+      "free": false,
+      "rating": 4.74,
+      "ratings": 2995,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    }
+  ],
+  "linux": [
+    {
+      "title": "Introduction to Linux (LFS101)",
+      "provider": "Linux Foundation",
+      "url": "https://training.linuxfoundation.org/training/introduction-to-linux/",
+      "free": true
+    },
+    {
+      "title": "Introduction to Linux",
+      "provider": "edX",
+      "url": "https://www.edx.org/learn/linux/the-linux-foundation-introduction-to-linux",
+      "free": true
+    }
+  ],
+  "machinelearning": [
+    {
+      "title": "Machine Learning",
+      "provider": "Google for Developers",
+      "url": "https://developers.google.com/machine-learning/crash-course",
+      "free": true
+    },
+    {
+      "title": "Machine Learning",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/specializations/machine-learning-introduction",
+      "free": false,
+      "rating": 4.89,
+      "ratings": 33051,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    },
+    {
+      "title": "Intro to Machine Learning",
+      "provider": "Kaggle",
+      "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
+      "free": true
+    }
+  ],
+  "dataanalysis": [
+    {
+      "title": "Pandas",
+      "provider": "Kaggle",
+      "url": "https://www.kaggle.com/learn/pandas",
+      "free": true
+    },
+    {
+      "title": "Google Data Analytics",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/professional-certificates/google-data-analytics",
+      "free": false,
+      "rating": 4.8,
+      "ratings": 123835,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    }
+  ],
+  "projectmanagement": [
+    {
+      "title": "Google Project Management",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/professional-certificates/google-project-management",
+      "free": false,
+      "rating": 4.86,
+      "ratings": 102282,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    },
+    {
+      "title": "Foundations of Project Management",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/learn/project-management-foundations",
+      "free": false,
+      "rating": 4.86,
+      "ratings": 102282,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    }
+  ],
+  "excel": [
+    {
+      "title": "Excel Skills for Business: Essentials",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/learn/excel-essentials",
+      "free": false,
+      "rating": 4.87,
+      "ratings": 51328,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    }
+  ],
+  "tableau": [
+    {
+      "title": "Data Visualization with Tableau",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/specializations/data-visualization",
+      "free": false,
+      "rating": 4.51,
+      "ratings": 6789,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    }
+  ],
+  "spark": [
+    {
+      "title": "Big Data Analysis with Scala and Spark",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/learn/scala-spark-big-data",
+      "free": false,
+      "rating": 4.64,
+      "ratings": 2601,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    }
+  ],
+  "terraform": [
+    {
+      "title": "Getting Started with Terraform for Google Cloud",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/learn/getting-started-with-terraform-for-google-cloud",
+      "free": false,
+      "rating": 4.64,
+      "ratings": 61,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    },
+    {
+      "title": "Fundamentals of Terraform on Azure",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/paths/terraform-fundamentals/",
+      "free": true
+    }
+  ],
+  "cicd": [
+    {
+      "title": "CI/CD: Automate Builds, Tests and Deployments",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/learn/continuous-integration-and-continuous-delivery-ci-cd",
+      "free": false,
+      "rating": 4.68,
+      "ratings": 265,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    },
+    {
+      "title": "Building multiple branches - Azure Pipelines",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/create-a-build-pipeline/",
+      "free": true
+    }
+  ],
+  "observability": [
+    {
+      "title": "Logging and Monitoring in Google Cloud",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/learn/logging-monitoring-observability-google-cloud",
+      "free": false,
+      "rating": 4.64,
+      "ratings": 225,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    },
+    {
+      "title": "Observability in Google Cloud",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/learn/observability-in-google-cloud",
+      "free": false,
+      "rating": 4.5,
+      "ratings": 10,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    },
+    {
+      "title": "Monitor Azure resources with Azure Monitor",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/design-monitoring-strategy-on-azure/",
+      "free": true
+    }
+  ],
+  "go": [
+    {
+      "title": "Programming with Google Go",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/specializations/google-golang",
+      "free": false,
+      "rating": 4.59,
+      "ratings": 2485,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    },
+    {
+      "title": "Getting Started with Go",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/learn/golang-getting-started",
+      "free": false,
+      "rating": 4.59,
+      "ratings": 2485,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    }
+  ],
+  "systemdesign": [
+    {
+      "title": "System Design Fundamentals",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/learn/pearson-system-design-fundamentals-livelesson-video-training-n1kdi",
+      "free": false,
+      "rating": 4.09,
+      "ratings": 11,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    },
+    {
+      "title": "Novice To Ninja: System Design (High Level Design)",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/learn/packt-novice-to-ninja-system-design-high-level-design-wjkff",
+      "free": false
+    }
+  ],
+  "microservices": [
+    {
+      "title": "Microservice Architectures",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/learn/microservices",
+      "free": false,
+      "rating": 4.13,
+      "ratings": 39,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    },
+    {
+      "title": "Foundations of Microservices and REST APIs with Spring Boot",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/learn/packt-foundations-of-microservices-and-rest-apis-with-spring-boot-drlce",
+      "free": false
+    }
+  ],
+  "java": [
+    {
+      "title": "Java Programming: Solving Problems with Software",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/learn/java-programming",
+      "free": false,
+      "rating": 4.57,
+      "ratings": 8097,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    },
+    {
+      "title": "Java Programming and Software Engineering Fundamentals",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/specializations/java-programming",
+      "free": false,
+      "rating": 4.62,
+      "ratings": 14961,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    }
+  ],
+  "springboot": [
+    {
+      "title": "Java Spring Boot",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/learn/java-spring-boot",
+      "free": false,
+      "rating": 4.42,
+      "ratings": 50,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    },
+    {
+      "title": "Spring Boot Foundations",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/learn/packt-spring-boot-foundations-lutga",
+      "free": false,
+      "rating": 4.71,
+      "ratings": 14,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    }
+  ],
+  "testing": [
+    {
+      "title": "Introduction to Software Testing",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/learn/introduction-software-testing",
+      "free": false,
+      "rating": 4.32,
+      "ratings": 840,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    },
+    {
+      "title": "Software Testing Fundamentals and Methodologies",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/learn/software-testing-fundamentals-and-methodologies",
+      "free": false,
+      "rating": 4.3,
+      "ratings": 23,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    }
+  ],
+  "security": [
+    {
+      "title": "Google Cybersecurity Professional Certificate",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/professional-certificates/google-cybersecurity",
+      "free": false,
+      "rating": 4.84,
+      "ratings": 42881,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    },
+    {
+      "title": "Describe Security Concepts and Methodologies",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-security-concepts-methodologies/",
+      "free": true
+    }
+  ],
+  "devops": [
+    {
+      "title": "Introduction to DevOps",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/learn/intro-to-devops",
+      "free": false,
+      "rating": 4.8,
+      "ratings": 4257,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    },
+    {
+      "title": "Introduction to DevOps and Site Reliability Engineering (LFS162)",
+      "provider": "Linux Foundation",
+      "url": "https://training.linuxfoundation.org/training/introduction-to-devops-and-site-reliability-engineering/",
+      "free": true
+    }
+  ],
+  "gcp": [
+    {
+      "title": "Google Cloud Fundamentals: Explore Core Cloud Services",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/learn/gcp-fundamentals",
+      "free": false,
+      "rating": 4.72,
+      "ratings": 49135,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    }
+  ],
+  "restapi": [
+    {
+      "title": "APIs",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/learn/apis",
+      "free": false,
+      "rating": 4.42,
+      "ratings": 400,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    },
+    {
+      "title": "Create a web API with ASP.NET Core controllers",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/build-web-api-aspnet-core/",
+      "free": true
+    }
+  ],
+  "agile": [
+    {
+      "title": "Agile Development",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/specializations/agile-development",
+      "free": false,
+      "rating": 4.74,
+      "ratings": 3585,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    },
+    {
+      "title": "Introduction to Agile Development and Scrum",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/learn/agile-development-and-scrum",
+      "free": false,
+      "rating": 4.85,
+      "ratings": 2777,
+      "ratingSource": "coursera",
+      "ratingCheckedAt": "2026-12-05"
+    }
+  ],
+  "fttx": [
+    {
+      "title": "FOA Lesson Plan: FTTx Overview",
+      "provider": "Fiber U",
+      "url": "https://www.fiberu.org/FTTX/index.html",
+      "free": true
+    },
+    {
+      "title": "The Fiber Optic Association FTTx Certification Program",
+      "provider": "FOA",
+      "url": "https://www.thefoa.org/FTTX/",
+      "free": false
+    },
+    {
+      "title": "FTTx Network Online Training Course and Certification",
+      "provider": "Edoxi",
+      "url": "https://www.edoxi.com/fttx-network-course",
+      "free": false
+    }
+  ],
+  "fiber": [
+    {
+      "title": "FOA Fiber U Lesson Plan: Basic Fiber Optics",
+      "provider": "Fiber U",
+      "url": "https://www.fiberu.org/basic/index.html",
+      "free": true
+    },
+    {
+      "title": "The Fiber Optic Association CFOT Certification",
+      "provider": "FOA",
+      "url": "https://www.thefoa.org/cfot.htm",
+      "free": false
+    },
+    {
+      "title": "Fiber-Optic Fundamentals I: Optical Signal Technology",
+      "provider": "NCTI",
+      "url": "https://ncti.com/course/?courseid=13043",
+      "free": false
+    }
+  ],
+  "gpon": [
+    {
+      "title": "FOA Lesson Plan: FTTx PON Types",
+      "provider": "Fiber U",
+      "url": "https://www.fiberu.org/FTTX/LP3.html",
+      "free": true
+    },
+    {
+      "title": "Fiber-Optic Fundamentals IV: Architectures",
+      "provider": "NCTI",
+      "url": "https://ncti.com/course/?courseid=13034",
+      "free": false
+    }
+  ],
+  "telecom": [
+    {
+      "title": "FOA Fiber U Broadband Lesson Plan: Introduction",
+      "provider": "Fiber U",
+      "url": "https://www.fiberu.org/broadband/index.html",
+      "free": true
+    },
+    {
+      "title": "FOA Lesson Plan: Introduction To Outside Plant Fiber Optics",
+      "provider": "Fiber U",
+      "url": "https://www.fiberu.org/OSP/index.html",
+      "free": true
+    }
+  ],
+  "networkoperations": [
+    {
+      "title": "Certified Optical Network Operations Specialist",
+      "provider": "Nokia",
+      "url": "https://www.nokia.com/learning/certifications/onc/onos/",
+      "free": false
+    },
+    {
+      "title": "Nokia Network Services Platform (NSP) Certification",
+      "provider": "Nokia",
+      "url": "https://www.nokia.com/learning/certifications/nsp/",
+      "free": false
+    },
+    {
+      "title": "Fiber-Optic Maintenance I: Outside Plant",
+      "provider": "NCTI",
+      "url": "https://ncti.com/course/?courseid=13140",
+      "free": false
+    }
+  ],
+  "serviceassurance": [
+    {
+      "title": "NSP Network and Service Assurance",
+      "provider": "Nokia",
+      "url": "https://www.nokia.com/learning/solutions/nsp/network-service-assurance/",
+      "free": false
+    },
+    {
+      "title": "Nokia NSP Telemetry",
+      "provider": "Nokia",
+      "url": "https://www.nokia.com/learning/solutions/nsp/courses/telemetry/",
+      "free": false
+    },
+    {
+      "title": "FOA Fiber U Lesson Plan: Introduction To OTDRs",
+      "provider": "Fiber U",
+      "url": "https://www.fiberu.org/OTDR/index.html",
+      "free": true
+    }
+  ],
+  "fttxserviceassurance": [
+    {
+      "title": "FTTx Network Online Training Course and Certification",
+      "provider": "Edoxi",
+      "url": "https://www.edoxi.com/fttx-network-course",
+      "free": false
+    },
+    {
+      "title": "NSP Network and Service Assurance",
+      "provider": "Nokia",
+      "url": "https://www.nokia.com/learning/solutions/nsp/network-service-assurance/",
+      "free": false
+    },
+    {
+      "title": "FOA Fiber U Lesson Plan: Introduction To OTDRs",
+      "provider": "Fiber U",
+      "url": "https://www.fiberu.org/OTDR/index.html",
+      "free": true
+    }
+  ]
+}

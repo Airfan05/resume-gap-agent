@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en" data-theme="day">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Resume Gap Agent</title>
+  <meta name="description" content="Compare your resume with a job posting, see the gaps that matter, and get courses that actually exist.">
+  <meta name="theme-color" content="#14254d">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/intake.css">
+  <link rel="stylesheet" href="/career.css">
+  <link rel="stylesheet" href="/workspace.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="wordmark" href="/">Resume Gap <span>agent</span></a>
+    <div class="bar-right">
+      <span class="model" id="modelChip">connecting</span>
+      <a class="profile-link" href="/profile">Profile</a>
+      <form class="signout" id="signout" method="post" action="/logout" hidden>
+        <button type="submit">Sign out</button>
+      </form>
+      <button class="icon" id="themeBtn" type="button" aria-label="Switch to night mode" aria-pressed="false">
+        <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="intake" aria-labelledby="title">
+      <div class="intake-title">
+        <h1 id="title">See where your resume <em>meets the role.</em></h1>
+        <a class="scout-art scout-mobile" href="?page=interview" aria-label="Talk to Scout">
+          <img src="/scout.webp" alt="" width="640" height="640">
+        </a>
+      </div>
+      <p class="sub">See what the posting asks for, where your resume shows it, and what to work on before you apply.</p>
+      <a class="scout-invite" href="?page=interview">Talk to Scout <span aria-hidden="true">↗</span></a>
+
+      <button class="sample" id="sampleBtn" type="button">
+        Try it on a sample resume
+        <svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M7 17 17 7m0 0h-7m7 0v7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+
+      <form id="form" novalidate>
+        <div class="field">
+          <div class="field-head">
+            <span class="label">resume</span>
+            <div class="switch" role="group" aria-label="Resume source">
+              <button type="button" data-group="resume" data-mode="file" aria-pressed="true">file</button>
+              <button type="button" data-group="resume" data-mode="text" aria-pressed="false">paste</button>
+            </div>
+          </div>
+          <div class="profile" id="profile" hidden>
+            <div class="profile-copy">
+              <span class="label">saved resume</span>
+              <strong id="profileName"></strong>
+              <span class="hint" id="profileMeta"></span>
+            </div>
+            <div class="profile-actions">
+              <button class="ghost" id="editProfile" type="button">Edit sections</button>
+              <button class="ghost" id="forgetProfile" type="button">Forget</button>
+            </div>
+          </div>
+          <div class="profile-edit" id="profileEdit" hidden>
+            <div id="profileSections"></div>
+            <div class="profile-actions">
+              <button class="ghost" id="saveProfileBtn" type="button">Save profile</button>
+              <button class="ghost" id="cancelProfileBtn" type="button">Cancel</button>
+            </div>
+          </div>
+          <div data-panel="resume-file">
+            <label class="drop" id="dropzone" for="resume">
+              <input class="sr-file" type="file" id="resume" name="resume" accept=".pdf,.docx,.txt,.md">
+              <svg class="drop-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M14 3v5h5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              <span class="drop-copy">
+                <span class="drop-name" id="fileLabel">No file chosen</span>
+                <span class="drop-meta">PDF, DOCX, TXT or MD, up to 8 MB</span>
+              </span>
+              <span class="browse">Choose file</span>
+            </label>
+          </div>
+          <div data-panel="resume-text" hidden>
+            <textarea id="resumeText" name="resumeText" aria-label="Resume text" rows="7" placeholder="Paste the resume text. Useful when a PDF is a scan."></textarea>
+          </div>
+        </div>
+
+        <div class="field">
+          <div class="field-head">
+            <span class="label">job posting</span>
+            <div class="switch" role="group" aria-label="Job posting source">
+              <button type="button" data-group="job" data-mode="url" aria-pressed="true">link</button>
+              <button type="button" data-group="job" data-mode="text" aria-pressed="false">paste</button>
+            </div>
+          </div>
+          <div data-panel="job-url">
+            <input type="url" id="jobUrl" name="jobUrl" aria-label="Job posting link" placeholder="https://company.com/jobs/platform-engineer" autocomplete="off" spellcheck="false">
+            <p class="hint"><a href="/capture">Site refuses the reader? Capture the page.</a></p>
+          </div>
+          <div data-panel="job-text" hidden>
+            <textarea id="jobText" name="jobText" aria-label="Job posting text" rows="7" placeholder="Paste the posting. Useful when a site blocks the reader."></textarea>
+          </div>
+        </div>
+
+        <button class="primary" id="submitBtn" type="submit">
+          Analyse the gap
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+
+        <p class="fine">Contact details are stripped before any model call. Links are never written by the model.</p>
+        <p class="error" id="formError" role="alert" hidden></p>
+      </form>
+    </section>
+
+    <section class="output" aria-live="polite" aria-busy="false">
+      <div class="specimen" id="idle">
+        <div class="specimen-head">
+          <div>
+            <p class="note">Sample report</p>
+            <h2>Requirement review</h2>
+          </div>
+          <a class="scout-art specimen-scout" href="?page=interview" aria-label="Talk to Scout">
+            <img src="/scout.webp" alt="Scout, a magpie examining a résumé with a pink magnifying glass" width="640" height="640">
+          </a>
+        </div>
+        <div class="ledger">
+          <div class="row" data-status="met">
+            <span class="mark" aria-hidden="true">✓</span>
+            <div><strong>PostgreSQL</strong><span>Quoted from your resume.</span></div>
+          </div>
+          <div class="row" data-status="partial">
+            <span class="mark" aria-hidden="true">~</span>
+            <div><strong>Kubernetes</strong><span>Adjacent work, no direct proof.</span></div>
+          </div>
+          <div class="row" data-status="missing">
+            <span class="mark" aria-hidden="true">✗</span>
+            <div><strong>Terraform</strong><span>No project mentions Terraform. Add an example or practise it.</span></div>
+          </div>
+        </div>
+        <p class="specimen-foot">Requirements are weighted by importance. Your report quotes the posting so you can check each finding.</p>
+        <div class="specimen-plan">
+          <h3>Then a two-week plan</h3>
+          <div class="plan">
+            <div class="week">
+              <h4>week 1</h4>
+              <p>Work on the two highest-priority skills</p>
+              <ol>
+                <li>Kubernetes course, first module</li>
+                <li>A Terraform exercise you can describe</li>
+              </ol>
+            </div>
+            <div class="week">
+              <h4>week 2</h4>
+              <p>Prove the new skills</p>
+              <ol>
+                <li>Ship the exercise as a small project</li>
+                <li>Add it to the resume before applying</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="progress" id="progress" hidden>
+        <p class="label" id="progressLabel">reading the resume</p>
+        <div class="track"><span id="progressFill"></span></div>
+        <p class="specimen-foot">Two model passes: propose, then correct against the evidence.</p>
+      </div>
+
+      <article class="report" id="report" hidden></article>
+    </section>
+  </main>
+
+  <main id="workspace-page" class="workspace-page" hidden></main>
+  <nav id="workspace-nav" aria-label="Workspace navigation" hidden>
+    <span class="island-status"><span class="island-dot" aria-hidden="true"></span><span id="island-label">Analysis</span></span>
+    <div id="island-links" class="island-icons"></div>
+  </nav>
+
+  <footer class="foot">
+    <span>Two model calls, plus a retry when the reply is unusable.</span>
+    <span id="footModel"></span>
+  </footer>
+
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

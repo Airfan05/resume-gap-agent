@@ -1,0 +1,22 @@
+{
+  "name": "resume-gap-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Resume vs job-posting gap analysis with verified course recommendations",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test",
+    "gate": "node verify/gate.mjs",
+    "verify:workspace": "node verify/workspace.mjs && node verify/decisions.mjs",
+    "verify:profile": "node verify/profile.mjs",
+    "linkcheck": "node verify/linkcheck.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "fflate": "^0.8.2",
+    "unpdf": "^1.4.0"
+  }
+}

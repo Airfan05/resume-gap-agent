@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en" data-theme="day">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Resume Gap Agent</title>
+  <meta name="description" content="See where your resume meets a role, what is missing, and which verified course closes each gap.">
+  <meta name="theme-color" content="#14254d">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/welcome.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="wordmark" href="/">Resume Gap <span>agent</span></a>
+    <div class="bar-right">
+      <a class="welcome-signin" href="/login">Sign in</a>
+    </div>
+  </header>
+
+  <main class="welcome">
+    <div class="welcome-hero">
+      <div>
+        <p class="welcome-kicker">A private job-fit analyser</p>
+        <h1>Know the gap <em>before</em> you apply.</h1>
+        <p class="welcome-lede">Add your resume once. Paste the posting. See which requirements your resume actually evidences, what is missing, and a checked course for each skill.</p>
+        <div class="welcome-actions">
+          <a class="welcome-cta" href="/login">Sign in to analyse</a>
+          <a class="welcome-link" href="#how">How it works</a>
+          <a class="welcome-link" href="/signup">Create an account</a>
+        </div>
+      </div>
+      <figure class="scout-art welcome-scout">
+        <img src="/scout.webp" alt="Scout, a magpie examining a résumé with a pink magnifying glass" width="640" height="640">
+      </figure>
+    </div>
+
+    <section class="welcome-steps" id="how" aria-label="How it works">
+      <article>
+        <span>01</span>
+        <h2>Your resume, once</h2>
+        <p>It is stored as a profile in your browser. Edit it by section, no re-upload on every visit.</p>
+      </article>
+      <article>
+        <span>02</span>
+        <h2>The posting</h2>
+        <p>Paste a link or the text. Sites that block readers have a one-click capture from the page you already see.</p>
+      </article>
+      <article>
+        <span>03</span>
+        <h2>The evidence</h2>
+        <p>Every skill requirement is marked met, partial or missing, with a quote from your resume. Missing skills get a specific course.</p>
+      </article>
+    </section>
+
+    <p class="welcome-note">Location, availability and internship duration are conditions, not criteria. They are listed separately and never scored as skills. Course links are checked pages, never search results.</p>
+  </main>
+
+  <footer class="foot">
+    <span>Two model calls, plus a retry when the reply is unusable.</span>
+  </footer>
+</body>
+</html>

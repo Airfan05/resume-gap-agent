@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en" data-theme="day">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Capture a posting, Resume Gap Agent</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="wordmark" href="/">Resume Gap <span>agent</span></a>
+    <div class="bar-right">
+      <button class="icon" id="themeBtn" type="button" aria-label="Switch to night mode" aria-pressed="false">
+        <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="capture">
+    <h1>Capture the posting you can already see.</h1>
+    <p class="sub">LinkedIn, Indeed, JobStreet and some Workday pages refuse automated readers. This reads the page in your own signed-in browser, so no password leaves your machine and nothing is scraped in the background.</p>
+
+    <ol class="steps">
+      <li>Drag the button below to your bookmarks bar. If your browser will not drag, copy the code and make a bookmark manually.</li>
+      <li>Open the job posting in the same browser and click the bookmark. A new tab opens here with the posting already filled in.</li>
+      <li>Attach your resume and analyse.</li>
+    </ol>
+
+    <div class="capture-actions">
+      <a class="bookmarklet" id="bookmarklet" href="#" draggable="true">Capture job posting</a>
+      <button class="ghost" id="copyBtn" type="button">Copy the code</button>
+    </div>
+
+    <p class="fine" id="copyNote" role="status"></p>
+
+    <details class="paste">
+      <summary>Manual bookmark</summary>
+      <p class="fine">Create a bookmark, then paste this as its address. It must start with <code>javascript:</code>.</p>
+      <textarea id="code" rows="4" readonly aria-label="Bookmarklet code"></textarea>
+    </details>
+
+    <p class="fine">The text stays in this tab's address fragment until you submit it, so the server does not receive it while you edit. It is redacted before any model call, like any pasted resume.</p>
+    <p class="fine"><a href="/">Back to the analyser</a></p>
+  </main>
+
+  <script src="/capture.js" type="module"></script>
+</body>
+</html>

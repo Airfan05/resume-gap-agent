@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en" data-theme="day">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Your profile, Resume Gap Agent</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#14254d">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/workspace.css">
+  <link rel="stylesheet" href="/profile-page.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="wordmark" href="/">Resume Gap <span>agent</span></a>
+    <div class="bar-right">
+      <a class="profile-link" href="/">Back to analyser</a>
+    </div>
+  </header>
+
+  <main class="profile-page">
+    <div class="pf-intro">
+      <h1>Your profile</h1>
+    </div>
+
+    <section class="profile-card" aria-labelledby="identityTitle">
+      <h2 id="identityTitle">About you</h2>
+      <p class="pf-canon">
+        <strong class="pf-canon-name" id="identityName">No name yet</strong>
+        <span class="pf-canon-role" id="identityRole">No target role yet</span>
+      </p>
+      <p class="pf-source" id="identitySource"></p>
+
+      <div class="pf-fields">
+        <label for="displayName">Name</label>
+        <input id="displayName" maxlength="80" autocomplete="name">
+        <label for="targetRole">Target role</label>
+        <input id="targetRole" maxlength="120" placeholder="Platform engineer">
+      </div>
+      <div class="pf-actions">
+        <button class="ghost" id="saveIdentity" type="button">Save details</button>
+        <p class="pf-note" id="saveIdentityNote" hidden>Finish the open edit to save your details.</p>
+      </div>
+    </section>
+
+    <section class="profile-card" id="resumeFacts" hidden aria-labelledby="factsTitle">
+      <div class="profile-head"><h2 id="factsTitle">Profile summary</h2><button class="ghost" id="editFacts" type="button">Edit summary</button></div>
+      <dl class="facts" id="facts"></dl>
+      <form id="factEditor" hidden>
+        <p class="hint">Correct your profile summary here. To change what the analyser reads, edit the résumé text below.</p>
+        <div id="factFields" class="pf-fields"></div>
+        <div class="pf-actions"><button type="submit" class="primary">Save summary</button><button type="button" class="ghost" id="cancelFacts">Cancel</button></div>
+      </form>
+    </section>
+
+    <section class="profile-card" aria-labelledby="resumeTitle">
+      <div class="profile-head">
+        <div>
+          <h2 id="resumeTitle">Resume text</h2>
+          <strong id="profileName">No resume saved</strong>
+          <span id="profileMeta" class="hint"></span>
+        </div>
+        <div class="profile-actions">
+          <label class="ghost file-btn">Add or replace resume<input id="resumeFile" type="file" accept=".pdf,.docx,.txt,.md"></label>
+          <button class="ghost" id="forgetProfile" type="button">Forget</button>
+        </div>
+      </div>
+      <p class="hint" id="sectionsHint">Every part of the saved text, including anything before the first heading. Editing a section changes what the analyser reads.</p>
+      <p class="pf-empty" id="sectionsEmpty">No resume saved yet. Add a PDF, DOCX or text file to see and edit its text.</p>
+      <div class="pf-sections" id="profileSections" hidden></div>
+    </section>
+
+    <p id="status" role="status" aria-live="polite" class="hint"></p>
+  </main>
+
+  <footer class="foot">
+    <span>Your resume stays on this device until you analyse.</span>
+  </footer>
+
+  <script src="/profile-page.js" type="module"></script>
+</body>
+</html>

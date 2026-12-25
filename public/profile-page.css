@@ -1,0 +1,85 @@
+/* Profile screen only. Every selector is scoped to .profile-page so the analyser page is untouched. */
+
+.profile-page .pf-intro { display: grid; gap: 6px; }
+
+.profile-page .pf-canon {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 14px;
+  margin: 0;
+}
+.profile-page .pf-canon-name { font: 400 clamp(1.5rem, 4vw, 2rem)/1.15 var(--serif); }
+.profile-page .pf-canon-role { color: var(--ink-soft); font-size: 15px; }
+.profile-page .pf-canon-name.is-empty,
+.profile-page .pf-canon-role.is-empty { color: var(--ink-faint); font-weight: 400; }
+
+.profile-page .pf-source { margin: 0; font: 500 11px var(--mono); color: var(--ink-faint); }
+.profile-page .pf-fields { display: grid; gap: 6px; }
+.profile-page .pf-fields :is(input, textarea) { width: 100%; min-width: 0; }
+.profile-page .pf-fields textarea {
+  border: 1px solid var(--rule); border-radius: 10px; padding: 10px 12px;
+  color: var(--ink); background: var(--paper); font: inherit; resize: vertical;
+}
+.profile-page .facts dd { white-space: pre-line; }
+.profile-page #factEditor .pf-actions { margin-top: 16px; }
+.profile-page #saveIdentity, .profile-page .pf-editor .pf-actions button:first-child {
+  background: var(--hot-pink); color: #101a34; border-color: transparent;
+}
+.profile-page .file-btn { position: relative; cursor: pointer; }
+.profile-page .file-btn:focus-within { outline: 2px solid var(--hot-pink); }
+.profile-page .file-btn input { position: absolute; inset: 0; opacity: 0; min-height: 0; width: 100%; cursor: pointer; }
+.profile-page .pf-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
+.profile-page .pf-note { margin: 0; color: var(--ink-faint); font-size: 12px; }
+
+.profile-page .pf-sections { display: grid; }
+.profile-page .pf-section {
+  display: grid;
+  gap: 8px;
+  padding: 14px 0;
+  border-top: 1px solid var(--rule-soft);
+}
+.profile-page .pf-section:first-child { border-top: 0; padding-top: 2px; }
+.profile-page .pf-section-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.profile-page .pf-section-title {
+  margin: 0;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  font: 500 12px var(--mono);
+  color: var(--ink-soft);
+}
+
+.profile-page .pf-body {
+  margin: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  color: var(--ink-soft);
+  font-size: 14px;
+  line-height: 1.6;
+}
+.profile-page .pf-body.is-empty { color: var(--ink-faint); font-style: italic; }
+
+.profile-page .pf-editor { display: grid; gap: 8px; }
+.profile-page .pf-editor textarea {
+  width: 100%;
+  min-height: 8rem;
+  resize: vertical;
+  padding: 10px 12px;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  font: inherit;
+  font-size: 14px;
+  line-height: 1.55;
+}
+.profile-page .pf-editor textarea:focus { outline: 2px solid var(--pencil); outline-offset: 1px; }
+
+.profile-page .pf-sections .ghost { min-height: 44px; }
+.profile-page .pf-empty { margin: 0; color: var(--ink-faint); font-size: 14px; }
+
+@media (max-width: 600px) {
+  .profile-page .pf-section-head { align-items: flex-start; }
+  .profile-page .pf-editor .pf-actions .ghost { flex: 1 1 8rem; }
+  .profile-page .pf-canon-role { flex-basis: 100%; }
+}
